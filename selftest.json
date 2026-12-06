@@ -9,5 +9,10 @@
    "at": "t2"
   }
  },
- "picks": {}
+ "picks": {
+  "clue": {
+   "status": "tonight",
+   "at": "t3"
+  }
+ }
 }
