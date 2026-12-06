@@ -4,7 +4,9 @@
   "zodiac": {
    "g_seen": true,
    "g_op": 1,
-   "at": "t1"
+   "r_seen": true,
+   "r_op": 2,
+   "at": "t2"
   }
  },
  "picks": {}
