@@ -1,0 +1,182 @@
+{
+ "v": 1,
+ "ratings": {
+  "127-hours": {
+   "g_op": 2,
+   "at": "2026-10-31T23:38:14.640Z"
+  },
+  "14-peaks-nothing-is-impossible": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:56:00.494Z"
+  },
+  "anora": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T03:03:27.151Z"
+  },
+  "argentina-1985": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:43:05.869Z"
+  },
+  "being-john-malkovich": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:56:10.993Z"
+  },
+  "bugonia": {
+   "g_seen": true,
+   "g_op": 1,
+   "at": "2026-10-17T03:03:30.904Z"
+  },
+  "children-of-men": {
+   "g_seen": true,
+   "g_op": 3,
+   "at": "2026-10-17T02:53:33.118Z"
+  },
+  "conclave": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:43:10.489Z"
+  },
+  "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb": {
+   "g_seen": true,
+   "g_op": 1,
+   "at": "2026-10-17T02:57:20.953Z"
+  },
+  "eat-pray-love": {
+   "g_op": 2,
+   "at": "2026-10-17T02:51:29.368Z"
+  },
+  "ex-machina-2014": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:56:48.480Z"
+  },
+  "fire-of-love-2022": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:56:19.754Z"
+  },
+  "hunt-for-the-wilderpeople": {
+   "g_seen": true,
+   "g_op": 1,
+   "at": "2026-10-17T02:52:27.353Z"
+  },
+  "in-bruges": {
+   "r_seen": true,
+   "r_op": 3,
+   "at": "2026-10-17T02:43:00.969Z"
+  },
+  "little-miss-sunshine": {
+   "g_seen": true,
+   "g_op": 1,
+   "at": "2026-10-17T02:56:56.004Z"
+  },
+  "marty-supreme": {
+   "g_seen": true,
+   "g_op": 3,
+   "at": "2026-10-17T02:56:33.313Z"
+  },
+  "mickey-17": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T03:04:27.304Z"
+  },
+  "mollys-game": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:41:44.766Z"
+  },
+  "moneyball": {
+   "g_seen": true,
+   "g_op": 3,
+   "at": "2026-10-17T02:56:24.511Z"
+  },
+  "one-battle-after-another": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:54:10.951Z"
+  },
+  "poor-things-2023": {
+   "g_seen": true,
+   "g_op": 1,
+   "at": "2026-10-17T03:04:35.217Z"
+  },
+  "searching-for-sugar-man": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:45:49.256Z"
+  },
+  "society-of-the-snow": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T03:02:20.738Z"
+  },
+  "sorry-to-bother-you": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T02:50:51.331Z"
+  },
+  "spotlight": {
+   "g_seen": true,
+   "g_op": 3,
+   "at": "2026-10-17T02:45:52.724Z"
+  },
+  "the-alpinist": {
+   "g_seen": true,
+   "g_op": 3,
+   "at": "2026-10-17T03:01:11.550Z"
+  },
+  "the-banshees-of-inisherin": {
+   "g_seen": false,
+   "r_seen": true,
+   "r_op": 3,
+   "at": "2026-10-31T23:37:09.742Z"
+  },
+  "the-big-lebowski": {
+   "g_seen": true,
+   "g_op": 1,
+   "at": "2026-10-17T03:00:57.082Z"
+  },
+  "the-big-sick": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T03:03:07.700Z"
+  },
+  "the-celebration": {
+   "g_seen": true,
+   "g_op": 1,
+   "at": "2026-10-17T03:02:46.503Z"
+  },
+  "the-lives-of-others": {
+   "r_seen": true,
+   "r_op": 3,
+   "at": "2026-10-17T02:46:22.340Z"
+  },
+  "the-secret-in-their-eyes": {
+   "g_seen": true,
+   "g_op": 3,
+   "at": "2026-10-17T02:42:48.544Z"
+  },
+  "tims-vermeer": {
+   "g_seen": true,
+   "g_op": 2,
+   "r_seen": true,
+   "r_op": 2,
+   "at": "2026-10-31T23:36:40.915Z"
+  },
+  "triangle-of-sadness": {
+   "g_seen": true,
+   "g_op": 2,
+   "at": "2026-10-17T03:03:35.264Z"
+  },
+  "zodiac": {
+   "g_seen": true,
+   "g_op": 3,
+   "at": "2026-10-17T02:53:45.605Z"
+  }
+ },
+ "picks": {}
+}
